@@ -1,7 +1,8 @@
 # Hassene Afif
 
-**Full-Stack & AI Software Engineer**  
-Building production-grade Full-Stack & AI systems.
+**AI Software Engineer**  
+Building production-grade AI systems.
+2x Anthropic Certified
  
 🔗 https://hasseneafif.com | https://linkedin.com/in/hasseneafif | hasseneafif@gmail.com 
 
@@ -22,7 +23,7 @@ Building production-grade Full-Stack & AI systems.
 
 **Frontend**: React, Next.js, Svelte, TypeScript, Tailwind, React Native  
 
-**AI & Data**: LLMs (GPT, LLaMA), RAG, LangChain, LoRA fine-tuning, embeddings, token optimization, Hugging Face, FAISS, Qdrant, data scraping & cleaning  
+**AI & Data**: LLMs, RAG, LangChain, LoRA fine-tuning, embeddings, token optimization, Hugging Face, FAISS, Qdrant, data scraping & cleaning  
 
 **Backend**: Python, Node.js, REST APIs, n8n automation, PostgreSQL, MongoDB, Supabase  
 
