@@ -21,12 +21,10 @@ Building production-grade AI systems.
 
 ## Tech Stack (what I actually use)
 
-**Frontend**: React, Next.js, Svelte, TypeScript, Tailwind, React Native  
-
 **AI & Data**: LLMs, RAG, LangChain, LoRA fine-tuning, embeddings, token optimization, Hugging Face, Qdrant, data scraping & cleaning  
 
-**Backend**: Python, Node.js, REST APIs, n8n automation, PostgreSQL, MongoDB, Supabase  
+**Frontend**: React, Next.js, Svelte, TypeScript, Tailwind, React Native  
 
-**Dev & Ops**: Docker, Git, SQL, performance optimization, production debugging
+**Backend**: Python, Node.js, REST APIs, n8n automation, PostgreSQL, MongoDB, Supabase, Docker, Git, SQL, performance optimization, production debugging  
 
 
